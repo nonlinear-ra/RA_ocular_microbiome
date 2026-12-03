@@ -1,0 +1,10 @@
+# Reproduced with CPython 3.10.15
+numpy==2.2.5
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.6.1
+xgboost==3.0.5
+statsmodels==0.14.6
+matplotlib==3.10.7
+joblib==1.5.3
+threadpoolctl==3.6.0
